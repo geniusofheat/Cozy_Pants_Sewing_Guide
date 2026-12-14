@@ -211,7 +211,7 @@ body{max-width:480px;padding:12px 20px 32px;font-family:'DM Sans',sans-serif;fon
 .dt{margin-left:auto;font:400 11px 'Space Mono',monospace;color:var(--muted);white-space:nowrap}
 .pl{display:inline-block;background:#fff;color:#000;border:1.5px solid #000;border-radius:10px;padding:6px 14px;font:700 16px/1.2 'DM Sans',sans-serif;margin:14px 0 6px}
 .pl[hidden]{display:none}
-.tline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 8px;padding:12px 0;border-top:3px solid #000;border-bottom:3px solid #000}
+.tline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 8px}
 #pt{margin:0;font-family:'Fraunces',serif;font-size:34px;font-weight:600;line-height:1.1;color:var(--ink)}
 #pt.long{font-size:27px}
 .hbtn{width:31px;height:31px;flex:0 0 auto;border-radius:4px;background:var(--blue);border:1.5px solid var(--blue);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:0;cursor:pointer}
@@ -229,6 +229,7 @@ button.sbox{cursor:pointer}
 .sbox .chev{flex:none;width:14px}
 .sbox .chev::before{content:"";display:block;border-left:11px solid #1d6fd8;border-top:7px solid transparent;border-bottom:7px solid transparent}
 .sbox .ct{margin-top:8px;font:500 15px 'DM Sans',sans-serif;color:var(--muted)}
+.cbox{overflow:visible;position:relative;margin-bottom:30px}.cbox::after{content:'';position:absolute;left:-1px;right:-1px;bottom:-17px;border-bottom:3px solid #000}
 .cbox .big{font:700 22px 'DM Sans',sans-serif}
 .panel{display:none;border:1px solid var(--line);border-radius:16px;background:#fff;padding:14px;margin-bottom:12px}
 body[data-v="sub"] .panel.cur{display:block}
