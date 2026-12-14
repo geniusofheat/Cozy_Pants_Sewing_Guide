@@ -858,7 +858,7 @@ body[data-v="sub"] .panel.cur{display:block}
       page({title:'Glossary',label:'Cozy Pants',back:{id:'home',name:'Cozy Pants'},desc:'Tap a term to go to its definition.',html:cbox(TERMS.length+' terms')+TERMS.map(function(t){return mkbar(t.id,t.name,null,1);}).join('')});
     } else if(r.t==='section'){
       var sc=r.sec;
-      page({title:sc.num+'  '+sc.title,label:'Section '+sc.num,back:{id:'contents',name:'Contents'},html:cbox(sc.subs.length+' subsections')+sc.subs.map(function(s){return mkbar(s.id,s.num+' &nbsp;'+s.title,s.info);}).join('')});
+      page({title:sc.title,label:'Section '+sc.num,back:{id:'contents',name:'Contents'},html:cbox(sc.subs.length+' subsections')+sc.subs.map(function(s){return mkbar(s.id,s.num+' &nbsp;'+s.title,s.info);}).join('')});
       if(sc.top){ movedTop=sc.top; movedSec=sc; pdesc.appendChild(sc.top); }
     } else {
       var sb=r.sub, sc2=r.sec;
