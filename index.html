@@ -862,7 +862,7 @@ body[data-v="sub"] .panel.cur{display:block}
       if(sc.top){ movedTop=sc.top; movedSec=sc; pdesc.appendChild(sc.top); }
     } else {
       var sb=r.sub, sc2=r.sec;
-      page({title:sb.num+' \u00a0'+sb.title,label:'Subsection '+sb.num,back:{id:sc2.id,name:'Section '+sc2.num},html:sb.tot?'<div class="sbox cbox nocount"><div class="hd"><span class="gt2 big">Total: <span id="totslot"></span></span></div></div>':''});
+      page({title:sb.title,label:'Subsection '+sb.num,back:{id:sc2.id,name:'Section '+sc2.num},html:sb.tot?'<div class="sbox cbox nocount"><div class="hd"><span class="gt2 big">Total: <span id="totslot"></span></span></div></div>':''});
       if(sb.tot){ var c=sb.tot.cloneNode(true); c.className=''; $('totslot').appendChild(c); }
       sc2.el.classList.add('cur'); sb.el.classList.add('cur');
     }
